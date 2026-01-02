@@ -1,2 +1,1 @@
-your_private_key_1
-your_private_key_2
+enter your private key here : 1 line 1 private key

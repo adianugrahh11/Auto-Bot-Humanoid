@@ -22,8 +22,8 @@
 
 Humanoid BOT is an automated tool designed to streamline onchain operations across multiple accounts. It provides seamless integration with Humanoid network and offers robust proxy support for enhanced security and reliability.
 
-**🔗 Get Started:** [Register on Humanoid](https://prelaunch.humanoidnetwork.org/ref/4FGZC3)
-
+**🔗 Get Started:** [Register on Humanoid](https://prelaunch.humanoidnetwork.org/ref/GR8MTR)
+**🔗 Join Channel Tele ETRX:** [ETRX Crypto](https://t.me/ETRxCrypto)
 > **Important:** Connect new evm wallet.
 
 ## ✨ Features
