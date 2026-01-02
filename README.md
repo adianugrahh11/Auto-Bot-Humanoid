@@ -158,7 +158,6 @@ We welcome contributions from the community! Here's how you can help:
 
 <div align="center">
 
-**Made with ❤️ by [vonssy](https://github.com/vonssy)**
 
 *Thank you for using Humanoid BOT! Don't forget to ⭐ star this repository.*
 
