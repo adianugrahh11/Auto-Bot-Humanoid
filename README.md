@@ -46,7 +46,7 @@ Humanoid BOT is an automated tool designed to streamline onchain operations acro
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/vonssy/Humanoid-BOT.git
+git clone https://github.com/adianugrahh11/Humanoid-Auto-Bot
 cd Humanoid-BOT
 ```
 
